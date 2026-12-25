@@ -1,0 +1,103 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-link {
+    margin-left: 12px;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 22px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.highlight {
+    background-color: #2463a6;
+}
+
+.page-banner {
+    background: linear-gradient(120deg, #183b63, #2875a8);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.page-banner h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.footer {
+    background-color: #172b4d;
+    color: white;
+    margin-top: 30px;
+}
+
+.form-control, .form-select {
+    padding: 12px;
+}
+
+.btn-primary {
+    background-color: #2463a6;
+    border-color: #2463a6;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+}
